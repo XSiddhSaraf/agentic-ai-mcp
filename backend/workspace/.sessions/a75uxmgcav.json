@@ -1,0 +1,42 @@
+[
+  {
+    "role": "user",
+    "content": "hi",
+    "timestamp": "2026-02-23T14:05:42.983087"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello! How can I help you today?\n",
+    "timestamp": "2026-02-23T14:05:44.521628"
+  },
+  {
+    "role": "user",
+    "content": "list my files",
+    "timestamp": "2026-02-23T14:05:51.834445"
+  },
+  {
+    "role": "assistant",
+    "content": "I found a directory named `.sessions` in your workspace. Is there anything else I can help you with?",
+    "timestamp": "2026-02-23T14:05:54.146559"
+  },
+  {
+    "role": "user",
+    "content": "connect to twitter and show latest 3 posts",
+    "timestamp": "2026-02-23T14:06:11.272517"
+  },
+  {
+    "role": "assistant",
+    "content": "To show you your latest 3 posts, I need your Twitter username. Could you please provide it?",
+    "timestamp": "2026-02-23T14:06:12.401635"
+  },
+  {
+    "role": "user",
+    "content": "xpressSiddharth",
+    "timestamp": "2026-02-23T14:06:46.641717"
+  },
+  {
+    "role": "assistant",
+    "content": "Here are the 3 latest posts from @xpressSiddharth:\n\n*   \ud83e\udd16 AI agents are revolutionizing productivity! #AI #MCP (142 likes, 38 retweets)\n*   Just shipped a new feature using Model Context Protocol. Mind blown! \ud83d\ude80 (89 likes, 21 retweets)\n*   The future of agentic AI is here and it's more accessible than ever. (305 likes, 97 retweets)\n\nPlease note that this is mock data. If you'd like to see live results, you'll need to set up your Twitter bearer token.",
+    "timestamp": "2026-02-23T14:06:49.291328"
+  }
+]
